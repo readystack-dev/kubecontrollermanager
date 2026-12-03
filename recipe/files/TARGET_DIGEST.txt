@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:fda07796c30e074dab71237681287d60d0cb10418b6645077ae2e006e3aa2043
-config_digest=sha256:c5657a0a96fad9bc905dbc19c77f66493fa754fb22cb405690bbca1d272abc01
-tag=readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r5
+image_manifest_digest=sha256:101288ce56faf6fb610a7f9c097979dc4a59fb91e2d9d206c4054b3ad7ba8d5a
+config_digest=sha256:65c033ca38c54111ffeccaa71d01fd28d17d8a31aee2f68e611933442d6437ca
+tag=readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r6
 probe_port=10257
 probe_path=/
 probe_timeout=180
