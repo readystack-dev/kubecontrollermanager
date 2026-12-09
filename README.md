@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fkubecontrollermanager-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/kubecontrollermanager) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/kubecontrollermanager)](https://hub.docker.com/r/readystack/kubecontrollermanager) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/kubecontrollermanager) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fkubecontrollermanager-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/kubecontrollermanager) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/kubecontrollermanager)](https://hub.docker.com/r/readystack/kubecontrollermanager)
 
 # kube-controller-manager: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r6`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r7`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v1.36.6-CE-ubuntu24.04-r6](https://github.com/readystack-dev/kubecontrollermanager/releases/tag/v1.36.6-CE-ubuntu24.04-r6)
-- Image: [`docker.io/readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r6`](https://hub.docker.com/r/readystack/kubecontrollermanager/tags), manifest digest `sha256:101288ce56faf6fb610a7f9c097979dc4a59fb91e2d9d206c4054b3ad7ba8d5a`
+- Release: [v1.36.6-CE-ubuntu24.04-r7](https://github.com/readystack-dev/kubecontrollermanager/releases/tag/v1.36.6-CE-ubuntu24.04-r7)
+- Image: [`docker.io/readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r7`](https://hub.docker.com/r/readystack/kubecontrollermanager/tags), manifest digest `sha256:c4947c65e8291214bbfa0849ac2d6a3eb0356be8612cfee966550cf98aa847d8`
 - Product page: https://readystack.dev/products/kubecontrollermanager
-- Source and build recipe: https://readystack.dev/products/kubecontrollermanager/recipe
-- Build trail: https://readystack.dev/products/kubecontrollermanager/trail/v1.36.6-CE-ubuntu24.04-r6
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=kubecontrollermanager
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: A team asks for several replicas of a web server. When a node fai
 
 From the upstream project's own description: https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager/, https://kubernetes.io/docs/concepts/overview/components/.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-03 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 83 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`999:999`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-03; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/kubecontrollermanager.
-
 kube-controller-manager is distributed under its upstream licence (Apache-2.0); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [v1.36.6-CE-ubuntu24.04-r6 release](https://github.com/readystack-dev/kubecontrollermanager/releases/tag/v1.36.6-CE-ubuntu24.04-r6): `ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r6.tar.gz` (500.6 MB), SHA-256 `e12f58541f0746742cffc35d65e1022f8ca433e3e0158916805baa3acb4360b3`.
+From the [v1.36.6-CE-ubuntu24.04-r7 release](https://github.com/readystack-dev/kubecontrollermanager/releases/tag/v1.36.6-CE-ubuntu24.04-r7): `ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r7.tar.gz` (504.9 MB), SHA-256 `c7eddc2e203061805a2d5259c8182a02e11c2245961b950c021f82854a741456`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r6.rebuild.json.sigstore ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r6.rebuild.json
+  --bundle ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r7.rebuild.json.sigstore ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r7.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r6.tar.gz
-cd v1.36.6-CE-ubuntu24.04-r6
+tar -xpzf ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r7.tar.gz
+cd v1.36.6-CE-ubuntu24.04-r7
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r6.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r7.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
