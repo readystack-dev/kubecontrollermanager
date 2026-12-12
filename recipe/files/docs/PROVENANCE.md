@@ -1,4 +1,4 @@
-# Provenance — kube-controller-manager (`v1.36.6-CE-ubuntu24.04-r7`)
+# Provenance — kube-controller-manager (`v1.36.6-CE-ubuntu24.04-r8`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796833261` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1797071055` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r7` — index digest `sha256:c4947c65e8291214bbfa0849ac2d6a3eb0356be8612cfee966550cf98aa847d8` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:21f27277b50c766b38377cc5bcda8dbc81d7ec41b9489bbe89f9f90b0009a27e` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r8` — index digest `sha256:8f11d20f91c822edbfdc1ac319b0701699b851c5c3b10902eeacb73d90ca9264` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:94ec4d600d0411bdc7e0ca3d037ff2163c0680f22add2bb097ec7c21ebd41f72` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r7`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/kubecontrollermanager:v1.36.6-CE-ubuntu24.04-r8`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r7.trail.json`, published beside this archive and signed with the release key (`ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r7.trail.json.sigstore`), and readable at https://readystack.dev/products/kubecontrollermanager/trail/v1.36.6-CE-ubuntu24.04-r7.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r8.trail.json`, published beside this archive and signed with the release key (`ReadyStack-kubecontrollermanager-v1.36.6-CE-ubuntu24.04-r8.trail.json.sigstore`), and readable at https://readystack.dev/products/kubecontrollermanager/trail/v1.36.6-CE-ubuntu24.04-r8.
 
